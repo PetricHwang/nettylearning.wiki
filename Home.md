@@ -1,0 +1,2 @@
+- [Protobuf](https://developers.google.com/protocol-buffers/) & [Thrift](https://thrift.apache.org/) 
+- [《Netty in Action》](https://www.manning.com/books/netty-in-action)
