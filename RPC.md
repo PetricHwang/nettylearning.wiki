@@ -7,6 +7,7 @@
 ## 安装Proto Buf
 1. [https://github.com/protocolbuffers/protobuf/releases](https://github.com/protocolbuffers/protobuf/releases)
 1. [protoc-3.7.0-rc-2-win64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0rc2/protoc-3.7.0-rc-2-win64.zip)
+1. [protobuf-java-3.7.0-rc-2.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.7.0rc2/protobuf-java-3.7.0-rc-2.zip)
 1. 配置环境变量 > 
    PROTOBUF_HOME:D:\protoc-3.7.0-rc-2-win64；PATH: %PROTOBUF_HOME%\bin; cmd 
    -> protoc --version
