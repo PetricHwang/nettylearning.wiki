@@ -13,3 +13,4 @@
    -> protoc --version
 1. 项目中引入protobuf-java依赖 >https://search.maven.org/artifact/com.google.protobuf/protobuf-java/3.7.0-rc1/bundle\
 1. 顺便把移动端（protobuf-java-util）依赖配上
+1. [study](https://developers.google.com/protocol-buffers/docs/javatutorial?hl=zh-CN)
