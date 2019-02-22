@@ -4,11 +4,11 @@
 ```
 Protobuf: *.proto文件
 
-ServerProject:
+ServerProject: Protobuf-Java
 
-Protobuf-Java: proto文件编译生成的java代码
+    Protobuf-Java: proto文件编译生成的java代码
 
-ClientProject:
+ClientProject: Protobuf-Java
 ```
 
 ## branch
