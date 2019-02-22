@@ -11,4 +11,5 @@
 1. 配置环境变量 > 
    PROTOBUF_HOME:D:\protobuf\protoc-3.7.0-rc1-win64；PATH: %PROTOBUF_HOME%\bin; cmd 
    -> protoc --version
-1. 项目中引入protobuf-java依赖 >https://search.maven.org/artifact/com.google.protobuf/protobuf-java/3.7.0-rc1/bundle
+1. 项目中引入protobuf-java依赖 >https://search.maven.org/artifact/com.google.protobuf/protobuf-java/3.7.0-rc1/bundle\
+1. 顺便把移动端（protobuf-java-util）依赖配上
